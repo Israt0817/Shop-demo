@@ -1,0 +1,73 @@
+[
+  {
+    "id" : 1 ,
+    "title" :"Black T-shirt" ,
+    "price" : 70,
+    "image" :"/image/Anime.jpg"
+     
+  },
+   {
+    "id" : 2 ,
+    "title" :"Black T-shirt",
+    "price" :2000,
+    "image" :"/image/blackTshirt.jpg"
+     
+  },
+   {
+    "id" : 3 ,
+    "title" : "Sweatshirt",
+    "price" : 120,
+    "image" :"/image/calo.jpg"
+     
+  },
+   {
+    "id" : 4,
+    "title" :"Dress",
+    "price" :2000,
+    "image" :"/image/dress.jpg"
+     
+  },
+   
+  
+  {
+    "id" : 5,
+    "title" : "Mac-Lipstick" ,
+    "price" : 265,
+    "image" :"/image/mac1.jpg"
+     
+  },
+  
+  {
+    "id" :6,
+    "title" :"Prada-bag" ,
+    "price" : 400,
+    "image" :"/image/prada.jpg"
+     
+  },
+ 
+  {
+    "id" : 7 ,
+    "title" :"T-shirt",
+    "price" :170,
+    "image" :"/image/shin.jpg"
+     
+  },
+  {
+    "id" : 8,
+    "title" :"T-shirt",
+    "price" :400,
+    "image" :"/image/summer.jpg"
+     
+  },
+   
+  {
+    "id" : 9 ,
+    "title" :"White T-shirt",
+    "price" : 50,
+    "image" :"/image/whiteTshirt.jpg"
+     
+  }
+  
+  
+
+]
